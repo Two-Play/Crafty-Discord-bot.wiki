@@ -10,7 +10,7 @@ Set `LOG_LEVEL=DEBUG` for more detail.
 | `Invalid configuration: Missing environment variables: ...` | Set the named variables, see [[Configuration]] |
 | `Login to Discord failed, check DISCORD_TOKEN` | Copy the token again from the Discord Developer Portal (Bot → Reset Token) |
 | `Enable the "Message Content Intent" ...` | Enable *Message Content Intent* under Bot → Privileged Gateway Intents |
-| `Login to Crafty failed, check SERVER_URL and the Crafty login settings` | Check the login, or use `CRAFTY_TOKEN` (required with two-factor authentication). Check `SERVER_URL`, `CRAFTY_USERNAME` and `CRAFTY_PASSWORD` |
+| `Login to Crafty failed, check SERVER_URL, CRAFTY_USERNAME and CRAFTY_PASSWORD` | Check the login, or use `CRAFTY_TOKEN` (required with two-factor authentication) |
 
 ## `list` says "No servers found"
 
